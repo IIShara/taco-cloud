@@ -1,4 +1,4 @@
-package com.example.taco_cloud;
+package com.example.taco_cloud.model;
 
 import lombok.Data;
 
