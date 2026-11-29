@@ -1,10 +1,10 @@
-package com.example.taco_cloud;
+package com.example.taco_cloud.model;
 
 import java.util.ArrayList;
+import java.util.Date;
 import java.util.List;
 
 import org.hibernate.validator.constraints.CreditCardNumber;
-
 import jakarta.validation.constraints.Digits;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Pattern;
@@ -12,6 +12,12 @@ import lombok.Data;
 
 @Data 
 public class TacoOrder {
+
+    private static final long serialVersionUID = 1L;
+
+    private Long id;
+
+    private Date placedAt;
     
     @NotBlank(message = "deliveryName обязательный парметр")
     private String deliveryName;
